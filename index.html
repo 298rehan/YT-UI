@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- This line makes the page fit properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube UI - Lab 9</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER (Top Navigation Bar) ===================== -->
+    <header class="header">
+
+        <!-- Left: Logo -->
+        <div class="header-left">
+            <a href="#">
+                <img src="images/logo.png" alt="YouTube Logo" class="logo">
+            </a>
+        </div>
+
+        <!-- Center: Search bar -->
+        <form class="search-bar">
+            <input type="text" placeholder="Search">
+            <button type="submit">&#128269;</button>
+        </form>
+
+        <!-- Right: Profile icon -->
+        <div class="header-right">
+            <img src="images/profile.png" alt="Profile" class="profile-icon">
+        </div>
+
+    </header>
+
+
+    <!-- ===================== SIDEBAR MENU ===================== -->
+    <nav class="sidebar">
+        <ul>
+            <li><a href="#" class="active"><span class="icon">&#127968;</span> Home</a></li>
+            <li><a href="#"><span class="icon">&#9889;</span> Shorts</a></li>
+            <li><a href="#"><span class="icon">&#128250;</span> Subscriptions</a></li>
+            <li><a href="#"><span class="icon">&#128218;</span> Library</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- ===================== MAIN CONTENT (Video Grid) ===================== -->
+    <main class="main-content">
+
+        <section class="video-grid">
+
+            <!-- Video Card 1 -->
+            <article class="video-card">
+                <img src="images/video1.jpg" alt="Laptop on a wooden desk" class="thumbnail">
+                <div class="video-info">
+                    <h3 class="video-title">Learn HTML &amp; CSS in 1 Hour - Full Beginner Course</h3>
+                    <p class="channel-name">CodeCraft Academy</p>
+                    <p class="video-stats">1.2M views &bull; 2 weeks ago</p>
+                </div>
+            </article>
+
+            <!-- Video Card 2 -->
+            <article class="video-card">
+                <img src="images/video2.jpg" alt="Norway fjord from a cliff" class="thumbnail">
+                <div class="video-info">
+                    <h3 class="video-title">Norway Fjords in 4K - Breathtaking Drone Footage</h3>
+                    <p class="channel-name">Wander Lens</p>
+                    <p class="video-stats">2.3M views &bull; 3 weeks ago</p>
+                </div>
+            </article>
+
+            <!-- Video Card 3 -->
+            <article class="video-card">
+                <img src="images/video3.jpg" alt="Fresh strawberries" class="thumbnail">
+                <div class="video-info">
+                    <h3 class="video-title">Easy No-Bake Strawberry Cheesecake Recipe</h3>
+                    <p class="channel-name">Kitchen with Sara</p>
+                    <p class="video-stats">845K views &bull; 5 days ago</p>
+                </div>
+            </article>
+
+            <!-- Video Card 4 -->
+            <article class="video-card">
+                <img src="images/video4.jpg" alt="Pug wrapped in a blanket" class="thumbnail">
+                <div class="video-info">
+                    <h3 class="video-title">Funny Pug Moments - Try Not to Laugh Challenge</h3>
+                    <p class="channel-name">Pet Planet</p>
+                    <p class="video-stats">3.1M views &bull; 1 month ago</p>
+                </div>
+            </article>
+
+            <!-- Video Card 5 -->
+            <article class="video-card">
+                <img src="images/video5.jpg" alt="Cup of latte with latte art" class="thumbnail">
+                <div class="video-info">
+                    <h3 class="video-title">How to Make Latte Art at Home - Barista Tips</h3>
+                    <p class="channel-name">Daily Brew</p>
+                    <p class="video-stats">412K views &bull; 2 days ago</p>
+                </div>
+            </article>
+
+            <!-- Video Card 6 -->
+            <article class="video-card">
+                <img src="images/video6.jpg" alt="Tent in snowy mountains" class="thumbnail">
+                <div class="video-info">
+                    <h3 class="video-title">Camping in the Himalayas - Solo Trek Vlog</h3>
+                    <p class="channel-name">Mountain Diaries</p>
+                    <p class="video-stats">1.7M views &bull; 8 months ago</p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
